@@ -10,7 +10,8 @@ import sys
 from datetime import datetime
 
 # Get the base URL from environment
-BASE_URL = "https://dev-showcase-451.preview.emergentagent.com"
+# Note: Using localhost due to external API routing issues
+BASE_URL = "http://localhost:3000"
 API_BASE = f"{BASE_URL}/api"
 
 def test_health_endpoint():
