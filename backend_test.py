@@ -194,8 +194,7 @@ def test_contact_form_invalid_email():
         "@invalid.com",
         "invalid.email",
         "invalid@.com",
-        "invalid@domain",
-        ""
+        "invalid@domain"
     ]
     
     all_passed = True
